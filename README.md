@@ -15,7 +15,8 @@ I'm a passionate **[Computer Engineer]** with experience in **[Software and Hard
 
 ## My Skills 🧠
 
-![Problem Solving](<img width="221" height="228" alt="image" src="https://github.com/user-attachments/assets/6d4d12e2-9811-43fd-b4a7-a3e8817d3146" />
+![Problem Solving](![download](https://github.com/user-attachments/assets/e9a6848b-4bfe-4070-8bdf-6ece55d26680)
+
 )
 ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
