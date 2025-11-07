@@ -1,4 +1,4 @@
-# Hi there, I'm [Nworie Ucchechukwu Victory]! 👋
+# Hi there, I'm [Nworie Uchechukwu Victory]! 👋
 
 ![Banner Image](your_banner_image_url_here)
 
@@ -14,14 +14,11 @@ I'm a passionate **[Computer Engineer]** with experience in **[Software and Hard
 - plus I'm always open to learn new things as wells as ready to teach the things I know]**
 
 ## My Skills 🧠
+PROBLEM SOLVING
+CRITICAL THINKING
+MATHEMATICS
+COMMUNICATION
 
-![Problem Solving](![download](https://github.com/user-attachments/assets/e9a6848b-4bfe-4070-8bdf-6ece55d26680)
-
-)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 
 *Replace the above skill badges with your own skills and expertise. To create more badges, use [checkout this repo](https://github.com/alexandresanlim/Badges4-README.md-Profile).*
 
